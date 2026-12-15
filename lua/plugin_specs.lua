@@ -273,6 +273,19 @@ lazy=true,
     end,
   },
   {
+    "echasnovski/mini.animate",
+    version = false,
+    config = function()
+      require("mini.animate").setup({
+        scroll = { enable = true, timing = require("mini.animate").gen_timing.linear({ duration = 1000, unit = "total" }),},
+        cursor = { enable = true },
+        resize = { enable = false },
+        open = { enable = true },
+        close = { enable = false },
+      })
+    end,
+  },
+  {
     "luukvbaal/statuscol.nvim",
     opts = {},
     config = function()
